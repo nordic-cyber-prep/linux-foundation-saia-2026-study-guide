@@ -64,7 +64,7 @@ A technical exam blueprint, three architecture decision tables, a **printable 1-
 
 ---
 
-## 3. Sample Scenario Questions (From the 240-Question Practice Bank)
+## 3. Sample Scenario Questions (From the 600-Question Practice Bank)
 
 ### Question 1 (Domain 2 — MCP Tool Schema Drift & Confused Deputy)
 
@@ -160,4 +160,4 @@ The pod shares nodes and outbound internet access with credentialed promotion jo
 
 1. **Printable 1-Page Reference:** [Download `saia_2026_cheat_sheet.pdf`](./saia_2026_cheat_sheet.pdf) for last-day exam review.
 2. **Free 12-Question SAIA Domain Diagnostic:** [Run the Browser Readiness Check](https://exams.nordiccyberpress.workers.dev/linux-foundation-saia-2026.html) to pinpoint weak domains across all 6 SAIA areas.
-3. **Full 240-Question Udemy Practice Suite (Author Referral Link):** [Open 6 SAIA Practice Tests (2 Timed 60Q Mocks + 4 Focused Domain Drills)](https://www.udemy.com/course/linux-foundation-secure-ai-associate-saia-practice-exams/?referralCode=D909E33308008CC6B696) *(open in a desktop browser for standard checkout pricing).*
+3. **Full 600-Question Udemy Practice Suite (Author Referral Link):** [Open 6 SAIA Practice Tests (3 Timed 60Q Mocks + 3 Deep 140Q Domain-Pair Banks, 39 Choose TWO)](https://www.udemy.com/course/linux-foundation-secure-ai-associate-saia-practice-exams/?referralCode=D909E33308008CC6B696) *(open in a desktop browser for standard checkout pricing).*
