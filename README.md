@@ -1,4 +1,4 @@
-# Linux Foundation & OpenSSF Secure AI Associate (SAIA) — 2026 Exam Blueprint & Study Guide
+# Linux Foundation & OpenSSF Secure AI Associate (SAIA) — 2027 Exam Blueprint & Study Guide
 
 *Independent MIT study notes by Nordic Cyber Compliance Press (not affiliated with, endorsed by, or sponsored by The Linux Foundation or OpenSSF; includes an author-disclosed Udemy practice link below).*
 
@@ -11,7 +11,7 @@ A technical exam blueprint, three architecture decision tables, a **printable 1-
 
 ---
 
-## 1. Exam Blueprint at a Glance (2026)
+## 1. Exam Blueprint at a Glance (2027)
 
 | Exam Parameter | Published Value |
 | :--- | :--- |
@@ -160,4 +160,4 @@ The pod shares nodes and outbound internet access with credentialed promotion jo
 
 1. **Printable 1-Page Reference:** [Download `saia_2026_cheat_sheet.pdf`](./saia_2026_cheat_sheet.pdf) for last-day exam review.
 2. **Free 12-Question SAIA Domain Diagnostic:** [Run the Browser Readiness Check](https://exams.nordiccyberpress.workers.dev/linux-foundation-saia-2026.html) to pinpoint weak domains across all 6 SAIA areas.
-3. **Full 600-Question Udemy Practice Suite (Author Referral Link):** [Open 6 SAIA Practice Tests (3 Timed 60Q Mocks + 3 Deep 140Q Domain-Pair Banks, 39 Choose TWO)](https://www.udemy.com/course/linux-foundation-secure-ai-associate-saia-practice-exams/?referralCode=D909E33308008CC6B696) *(open in a desktop browser for standard checkout pricing).*
+3. **Full 600-Question Udemy Practice Suite (Author Referral Link):** [Open 6 SAIA Practice Tests (3 Timed 60Q Mocks + 3 Deep 140Q Domain-Pair Banks, 39 Choose TWO)](https://www.udemy.com/course/linux-foundation-secure-ai-associate-saia-practice-exams/?referralCode=D909E33308008CC6B696) *(or open via the free diagnostic hub above to auto-apply any active direct instructor discount).*
